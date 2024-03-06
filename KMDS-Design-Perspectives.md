@@ -1,5 +1,2 @@
-Welcome to the KMDS wiki!
-Documentation and design perspectives for KMDS will be provided here, stay tuned.
-
-## Note:
-The content under the feature documentation will move to the wiki incrementally.
+### Scope of KMDS
+KMDS is a tool that is meant to be used as part of data analysis. It is *not* a data analysis or modelling library, like say, _scikit-learn_. It is meant to be used by _data analysts_ and _data scientists_. A lot of work in data science is experimental and incremental and _usually_ a data scientist or data analyst does not have an epiphany about the right modelling approach to take with a particular task. There is usually a path of principled experimentation and analysis to get to the right approach. In figuring out this path, there is usually a lot of tedious steps, figuring out the inherent structure in the data, the data quality, understanding the problem being modelled, the modelling approach that is likely to have a reasonable chance of getting us to the goal. W
